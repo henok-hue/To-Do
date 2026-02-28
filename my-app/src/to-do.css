@@ -1,0 +1,1370 @@
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   
+    }
+    
+    .logo {
+        position: relative;
+        left: 660px;
+        width: 100px;
+        height: 100px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: 20px;
+       left: 500px;
+        
+        font-size: 100px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 800px;
+      left: 600px;
+      bottom: 100px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 406px;
+        height: 306px;
+        rotate: 30deg;
+        top: 390px;
+        right: 750px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 306px;
+        height: 306px;
+        left: 80px;
+        top: -20px;
+    }
+.book {  
+        width: 800px;
+        height: 550px;
+        position: relative;
+        top: -200px;
+        left: -300px;
+        rotate: 10deg;
+    }
+    .input {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 270px;
+        height: 40px;
+         right: 230px;
+        position: relative;
+        bottom: 990px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add-button {
+        position: relative;
+        left: -210px;
+        top: -975px;
+        width: 36px;
+        height: 36px;
+    }
+
+ .img-pen {
+        width: 270px;
+        height: 270px;
+        rotate: -90deg;
+        position: relative;
+        left: 0px;
+        bottom: 440px;
+    }
+
+ .to-dos{
+        position: relative;
+            width: 200px;
+       bottom: 100px;
+       left: -590px;
+    }
+
+.delete-button {
+        position: relative;
+        left: 320px;
+        top: -870px;
+        width: 36px;
+        height: 36px;
+    }
+    
+ .text {
+        font-size: 12px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+
+
+
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   
+    }
+    
+    .logo {
+        position: relative;
+        left: 660px;
+        width: 100px;
+        height: 100px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: 20px;
+       left: 500px;
+        
+        font-size: 100px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 800px;
+      left: 600px;
+      bottom: 100px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 406px;
+        height: 306px;
+        rotate: 30deg;
+        top: 390px;
+        right: 750px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 306px;
+        height: 306px;
+        left: 80px;
+        top: -20px;
+    }
+.book {  
+        width: 800px;
+        height: 550px;
+        position: relative;
+        top: -200px;
+        left: -300px;
+        rotate: 10deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 270px;
+        height: 40px;
+         right: 230px;
+        position: relative;
+        bottom: 990px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: -210px;
+        top: -975px;
+        width: 36px;
+        height: 36px;
+    }
+
+ .pen {
+        width: 270px;
+        height: 270px;
+        rotate: -90deg;
+        position: relative;
+        left: 0px;
+        bottom: 440px;
+    }
+
+ .ka{
+        position: relative;
+            width: 200px;
+       bottom: 100px;
+       left: -620px;
+ }
+
+.Del {
+        position: relative;
+        left: 320px;
+        top: -870px;
+        width: 36px;
+        height: 36px;
+    }
+    
+ .text {
+        font-size: 12px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+
+
+
+
+
+
+
+
+   body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   
+    }
+    
+    .logo {
+        position: relative;
+        left: 660px;
+        width: 100px;
+        height: 100px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: 20px;
+       left: 500px;
+        
+        font-size: 100px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 800px;
+      left: 600px;
+      bottom: 100px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 406px;
+        height: 306px;
+        rotate: 30deg;
+        top: 390px;
+        right: 750px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 306px;
+        height: 306px;
+        left: 80px;
+        top: -20px;
+    }
+.book {  
+        width: 800px;
+        height: 550px;
+        position: relative;
+        top: -200px;
+        left: -300px;
+        rotate: 10deg;
+    }
+    .input {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 270px;
+        height: 40px;
+         right: 230px;
+        position: relative;
+        bottom: 990px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: -210px;
+        top: -975px;
+        width: 36px;
+        height: 36px;
+    }
+
+ .pen {
+        width: 270px;
+        height: 270px;
+        rotate: -90deg;
+        position: relative;
+        left: 0px;
+        bottom: 440px;
+    }
+
+ .to-dos{
+        position: relative;
+            width: 200px;
+       bottom: 100px;
+       left: -590px;
+    }
+
+.Del {
+        position: relative;
+        left: 350px;
+        top: -870px;
+        width: 32px;
+        height: 32px;
+    }
+    
+ .text {
+        font-size: 12px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+
+
+  @media(max-width:1400px) {
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   width: 1430px;
+   position: relative;
+   right: 70px;
+    }
+    
+    .logo {
+        position: relative;
+        left: 630px;
+        width: 80px;
+        height: 80px;
+    }
+   
+      .ka{
+        position: relative;
+            width: 200px;
+       bottom: 60px;
+       left: -620px;
+    }
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: 20px;
+       left: 500px;
+        
+        font-size: 80px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 800px;
+      left: 600px;
+      bottom: 100px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 406px;
+        height: 306px;
+        rotate: 30deg;
+        top: 390px;
+        right: 750px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 306px;
+        height: 306px;
+        left: 50px;
+        top: -20px;
+    }
+.book {  
+        width: 760px;
+        height: 530px;
+        position: relative;
+        top: -200px;
+        left: -300px;
+        rotate: 10deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 240px;
+        height: 30px;
+         right: 230px;
+        position: relative;
+        bottom: 960px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: -210px;
+        top: -950px;
+        width: 26px;
+        height: 26px;
+    }
+
+ .pen {
+        width: 250px;
+        height: 250px;
+        rotate: -90deg;
+        position: relative;
+        left: 0px;
+        bottom: 440px;
+    }
+
+ .to-dos{
+        position: relative;
+            width: 180px;
+       bottom: 70px;
+       left: -630px;
+    }
+
+.Del {
+        position: relative;
+        left: 360px;
+        top: -870px;
+        width: 26px;
+        height: 26px;
+    }
+    
+ .text {
+        font-size: 10px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+  }
+    
+   
+    
+   @media(max-width:1200px) {
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   width: 1260px;
+   position: relative;
+   left: -130px;
+    }
+    
+    .logo {
+        position: relative;
+        left: 630px;
+        width: 80px;
+        height: 80px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: 20px;
+       left: 500px;
+        
+        font-size: 80px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 500px;
+      left: 600px;
+      bottom: 300px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 206px;
+        height: 206px;
+        rotate: 30deg;
+        top: 320px;
+        right: 550px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 306px;
+        height: 306px;
+        left: 310px;
+        top: -20px;
+    }
+.book {  
+        width: 660px;
+        height: 430px;
+        position: relative;
+        top: -200px;
+        left: -300px;
+        rotate: 10deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 240px;
+        height: 30px;
+         right: 250px;
+        position: relative;
+        bottom: 790px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: -230px;
+        top: -780px;
+        width: 26px;
+        height: 26px;
+    }
+
+ .pen {
+        width: 180px;
+        height: 180px;
+        rotate: -90deg;
+        position: relative;
+        left: 0px;
+        bottom: 440px;
+    }
+
+ .ka{
+        position: relative;
+            width: 170px;
+       bottom: -100px;
+       left: -650px;
+    }
+
+.Del {
+        position: relative;
+        left: 360px;
+        top: -870px;
+        width: 22px;
+        height: 22px;
+    }
+    
+ .text {
+        font-size: 10px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+  }
+      
+   
+    @media(max-width:1100px) {
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   width: 1285px;
+   position: relative;
+   left: -220px;
+    }
+    
+    .logo {
+        position: relative;
+        left: 630px;
+        width: 80px;
+        height: 80px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: 20px;
+       left: 500px;
+        
+        font-size: 80px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 500px;
+      left: 630px;
+      bottom: 300px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 206px;
+        height: 206px;
+        rotate: 30deg;
+        top: 660px;
+        right: 510px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 306px;
+        height: 306px;
+        left: 270px;
+        top: -20px;
+    }
+.book {  
+        width: 660px;
+        height: 430px;
+        position: relative;
+        top: -200px;
+        left: -300px;
+        rotate: 10deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 240px;
+        height: 30px;
+         right: 250px;
+        position: relative;
+        bottom: 790px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: -230px;
+        top: -780px;
+        width: 26px;
+        height: 26px;
+    }
+
+ .pen {
+        width: 180px;
+        height: 180px;
+        rotate: -90deg;
+        position: relative;
+        left: 0px;
+        bottom: 440px;
+    }
+
+ .ka{
+        position: relative;
+            width: 180px;
+       bottom: -110px;
+       left: -644px;
+    }
+
+.Del {
+        position: relative;
+        left: 360px;
+        top: -870px;
+        width: 22px;
+        height: 22px;
+    }
+    
+ .text {
+        font-size: 10px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+  }
+   @media(max-width:1000px) {
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   width: 1295px;
+   position: relative;
+   left: -350px;
+    }
+    
+    .logo {
+        position: relative;
+        left: 740px;
+        width: 80px;
+        height: 80px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: 20px;
+       left: 610px;
+        
+        font-size: 80px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 420px;
+      left: 630px;
+      bottom: 200px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 206px;
+        height: 206px;
+        rotate: 30deg;
+        top: 610px;
+        right: 330px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 256px;
+        height: 256px;
+        left: 400px;
+        top: -20px;
+    }
+.book {  
+        width: 560px;
+        height: 430px;
+        position: relative;
+        top: -280px;
+        left: -170px;
+        rotate: 10deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 170px;
+        height: 20px;
+         right: 130px;
+        position: relative;
+        bottom: 870px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: -120px;
+        top: -864px;
+        width: 22px;
+        height: 22px;
+    }
+
+ .pen {
+        width: 180px;
+        height: 180px;
+        rotate: -90deg;
+        position: relative;
+        left: 90px;
+        bottom: 320px;
+    }
+
+ .ka{
+        position: relative;
+            width: 150px;
+       bottom: -17px;
+       left: -540px;
+    }
+
+.Del {
+        position: relative;
+        left: 370px;
+        top: -870px;
+        width: 26px;
+        height: 26px;
+    }
+    
+ .text {
+        font-size: 10px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+  }
+
+ @media(max-width:900px) {
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   width: 1328px;
+   position: relative;
+   left: -470px;
+    }
+    
+    .logo {
+        position: relative;
+        left: 820px;
+        width: 80px;
+        height: 80px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: 20px;
+       left: 710px;
+        
+        font-size: 70px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 420px;
+      left: 630px;
+      bottom: 200px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 206px;
+        height: 206px;
+        rotate: 30deg;
+        top: 610px;
+        right: 220px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 226px;
+        height: 246px;
+        left: 460px;
+        top: -130px;
+    }
+.book {  
+        width: 560px;
+        height: 430px;
+        position: relative;
+        top: -270px;
+        left: -60px;
+        rotate: 10deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 170px;
+        height: 20px;
+         right: 0px;
+        position: relative;
+        bottom: 840px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: 20px;
+        top: -834px;
+        width: 22px;
+        height: 22px;
+    }
+
+ .pen {
+        width: 180px;
+        height: 180px;
+        rotate: -90deg;
+        position: relative;
+        left: 170px;
+        bottom: 320px;
+    }
+
+ .ka{
+        position: relative;
+            width: 150px;
+       bottom: -50px;
+       left: -420px;
+       gap: 950px
+       ;
+    }
+
+.Del {
+        position: relative;
+        left: 380px;
+        top: -870px;
+        width: 26px;
+        height: 26px;
+    }
+    
+ .text {
+        font-size: 10px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+  }
+
+ @media(max-width:800px) {
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   width: 1320px;
+   position: relative;
+   left: -550px;
+   top: 0px;
+    }
+    
+    .logo {
+        position: relative;
+        left: 893px;
+        width: 60px;
+        height: 60px;
+        top: 20px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: -10px;
+       left: 820px;
+        
+        font-size: 50px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 420px;
+      left: 630px;
+      bottom: 150px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 206px;
+        height: 206px;
+        rotate: 30deg;
+        top: 610px;
+        right: 220px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 226px;
+        height: 206px;
+        left: 465px;
+        top: -80px;
+    }
+.book {  
+        width: 460px;
+        height: 460px;
+        position: relative;
+        top: -200px;
+        left: 40px;
+        rotate: 10deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 130px;
+        height: 18px;
+         right: -90px;
+        position: relative;
+        bottom: 800px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: 98px;
+        top: -796px;
+        width: 19px;
+        height: 19px;
+    }
+
+ .pen {
+        width: 160px;
+        height: 160px;
+        rotate: -90deg;
+        position: relative;
+        left: 200px;
+        bottom: 320px;
+    }
+
+ .ka{
+        position: relative;
+            width: 120px;
+       bottom: -90px;
+       left: -340px;
+       gap: 950px
+       ;
+    }
+
+.Del {
+        position: relative;
+        left: 380px;
+        top: -870px;
+        width: 22px;
+        height: 22px;
+    }
+    
+ .text {
+        font-size: 10px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+  }
+
+@media(max-width:700px) {
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   width: 1330px;
+   position: relative;
+   left: -670px;
+   top: 0px;
+    }
+    
+    .logo {
+        position: relative;
+        left: 963px;
+        width: 60px;
+        height: 60px;
+        top: 20px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: -10px;
+       left: 890px;
+        
+        font-size: 50px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 420px;
+      left: 630px;
+      bottom: 150px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 206px;
+        height: 206px;
+        rotate: 30deg;
+        top: 610px;
+        right: 220px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 216px;
+        height: 186px;
+        left: 495px;
+        top: -130px;
+    }
+.book {  
+        width: 420px;
+        height: 430px;
+        position: relative;
+        top: -200px;
+        left: 120px;
+        rotate: 10deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 120px;
+        height: 13px;
+         right: -170px;
+        position: relative;
+        bottom: 710px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: 180px;
+        top: -708px;
+        width: 16px;
+        height: 16px;
+    }
+
+ .pen {
+        width: 100px;
+        height: 100px;
+        rotate: -90deg;
+        position: relative;
+        left: 300px;
+        bottom: 320px;
+    }
+
+ .ka{
+        position: relative;
+            width: 120px;
+       bottom: -170px;
+       left: -260px;
+       gap: 950px
+       ;
+    }
+
+.Del {
+        position: relative;
+        left: 380px;
+        top: -870px;
+        width: 20px;
+        height: 20px;
+    }
+    
+ .text {
+        font-size: 10px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+  }
+
+  @media(max-width:600px) {
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   width: 1370px;
+   position: relative;
+   left: -900px;
+   top: 0px;
+    }
+    
+    .logo {
+        position: relative;
+        left: 1087px;
+        width: 60px;
+        height: 60px;
+        top: 20px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: 0px;
+       left: 1040px;
+        
+        font-size: 40px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 420px;
+      left: 630px;
+      bottom: 150px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 206px;
+        height: 206px;
+        rotate: 30deg;
+        top: 610px;
+        right: 220px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 136px;
+        height: 186px;
+        left: 45px;
+        top: -0px;
+    }
+.book {  
+        width: 350px;
+        height: 400px;
+        position: relative;
+        top: -00px;
+        left: 310px;
+        rotate: 6deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 120px;
+        height: 13px;
+         right: -340px;
+        position: relative;
+        bottom: 520px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: 345px;
+        top: -516px;
+        width: 16px;
+        height: 16px;
+    }
+
+ .pen {
+        width: 150px;
+        height: 150px;
+        rotate: -90deg;
+        position: relative;
+        left: 400px;
+        bottom: 100px;
+    }
+
+ .ka{
+        position: relative;
+            width: 80px;
+       bottom: -380px;
+       left: -83px;
+       gap: 950px
+       ;
+
+       font-size: 10px;
+    }
+
+.Del {
+        position: relative;
+        left: 380px;
+        top: -875px;
+        width: 16px;
+        height: 16px;
+    }
+    
+ .text {
+        font-size: 10px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+  }
+
+   @media(max-width:450px) {
+body {
+    background-image: linear-gradient(#fce760 , #ffdd00);
+   width: 2020px;
+   position: relative;
+   left: -1650px;
+   top: 0px;
+    }
+    
+    .logo {
+        position: relative;
+        left: 1813px;
+        width: 40px;
+        height: 40px;
+        top: 20px;
+    }
+   
+     
+    header {
+        color: rgba(0, 255, 217, 0.54);
+        position: relative;
+        bottom: -10px;
+       left: 1780px;
+        width: 150px;
+        font-size: 25px;
+        font-family: Brush Script MT ;
+    }
+     .to-do-section {
+     position: relative;
+      width: 420px;
+      left: 630px;
+      bottom: 150px;
+    }
+.img-pinned-note {
+        position: relative;
+        width: 206px;
+        height: 206px;
+        rotate: 30deg;
+        top: 610px;
+        right: -920px;
+    }
+    .img-pencils {
+        position: relative;
+        width: 86px;
+        height: 126px;
+        left: 145px;
+        top: -0px;
+    }
+.book {  
+        width: 270px;
+        height: 300px;
+        position: relative;
+        top: -00px;
+        left: 1060px;
+        rotate: -5deg;
+    }
+    .an {
+        border: 1px solid rgb(99, 98, 98);
+        border-radius: 20px;
+       padding: 0;
+        width: 100px;
+        height: 13px;
+         right: -786px;
+        position: relative;
+        bottom: 260px;
+       gap: 30%;
+       background-color: rgba(255, 255, 255, 0.515);
+      color: black;
+       font-weight: bolder;
+       font-size: 100%;
+    }
+.add {
+        position: relative;
+        left: 790px;
+        top: -257px;
+        width: 16px;
+        height: 16px;
+    }
+
+ .pen {
+        width: 100px;
+        height: 100px;
+        rotate: -90deg;
+        position: relative;
+        left: 1270px;
+        bottom: 180px;
+    }
+
+ .ka{
+        position: relative;
+            width: 90px;
+       bottom: -540px;
+       left: 630px;
+       gap: 950px
+              ;
+              height: 35px;
+              font-size: 1px;
+    }
+
+.Del {
+        position: relative;
+        left: 400px;
+        top: -878px;
+        width: 10px;
+        height: 10px;
+    }
+    
+ .text {
+        font-size: 10px;
+        color: green;
+        top: -890px;
+        position: relative;
+        left: 420px;
+       
+    }
+
+  }
